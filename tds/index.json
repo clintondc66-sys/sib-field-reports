@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:13:54.481Z",
+ "updated": "2026-12-09T09:15:40.803Z",
  "sections": {
   "auto": [
    {
@@ -21,6 +21,20 @@
     "code": "",
     "group": "primer",
     "file": "tds/auto/primer/en-825r.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN NS260X",
+    "code": "",
+    "group": "sealer",
+    "file": "tds/auto/sealer/en-ns260x.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "FCLE XF308X",
+    "code": "",
+    "group": "sealer",
+    "file": "tds/auto/sealer/fcle-xf308x.pdf",
     "updated": "2026-12-09"
    },
    {
