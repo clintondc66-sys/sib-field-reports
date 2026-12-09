@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:37:44.486Z",
+ "updated": "2026-12-09T09:43:26.558Z",
  "sections": {
   "auto": [
    {
@@ -73,13 +73,6 @@
     "updated": "2026-12-09"
    },
    {
-    "name": "EN CC6770",
-    "code": "",
-    "group": "clear",
-    "file": "tds/auto/clear/en-cc6770.pdf",
-    "updated": "2026-12-09"
-   },
-   {
     "name": "EN CX MattClearSystem",
     "code": "",
     "group": "clear",
@@ -91,6 +84,13 @@
     "code": "",
     "group": "sealer",
     "file": "tds/auto/sealer/en-ns260x.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "FCLE EN CC6770",
+    "code": "",
+    "group": "clear",
+    "file": "tds/auto/clear/fcle-en-cc6770.pdf",
     "updated": "2026-12-09"
    },
    {
