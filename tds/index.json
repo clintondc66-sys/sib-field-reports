@@ -1,0 +1,44 @@
+{
+ "updated": "2026-12-09T09:06:12.067Z",
+ "sections": {
+  "auto": [
+   {
+    "name": "EN 105XR",
+    "code": "",
+    "group": "primer",
+    "file": "tds/auto/primer/en-105xr.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN 800R",
+    "code": "",
+    "group": "primer",
+    "file": "tds/auto/primer/en-800r.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN 825R",
+    "code": "",
+    "group": "primer",
+    "file": "tds/auto/primer/en-825r.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN XF308X",
+    "code": "",
+    "group": "primer",
+    "file": "tds/auto/primer/en-xf308x.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "M25011 CX PS107X HP Primer Surfacer V1 06.25 TDS",
+    "code": "",
+    "group": "primer",
+    "file": "tds/auto/primer/m25011-cx-ps107x-hp-primer-surfacer-v1-06-25-tds.pdf",
+    "updated": "2026-12-09"
+   }
+  ],
+  "aero": [],
+  "wood": []
+ }
+}
