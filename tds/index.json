@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:43:26.558Z",
+ "updated": "2026-12-09T10:51:51.549Z",
  "sections": {
   "auto": [
    {
@@ -115,7 +115,57 @@
     "updated": "2026-12-09"
    }
   ],
-  "aero": [],
+  "aero": [
+   {
+    "name": "CA40000",
+    "code": "",
+    "group": "top",
+    "file": "tds/aero/top/ca40000.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "Desothane HD 9008 Base Coat",
+    "code": "",
+    "group": "top",
+    "file": "tds/aero/top/desothane-hd-9008-base-coat.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "Desothane HD 9008B0900D",
+    "code": "",
+    "group": "clear",
+    "file": "tds/aero/clear/desothane-hd-9008b0900d.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "Desothane HS CA8800",
+    "code": "",
+    "group": "top",
+    "file": "tds/aero/top/desothane-hs-ca8800.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "P99 Wash Primer",
+    "code": "",
+    "group": "primer",
+    "file": "tds/aero/primer/p99-wash-primer.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "PAC33",
+    "code": "",
+    "group": "primer",
+    "file": "tds/aero/primer/pac33.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "PR143 Epoxy Primer",
+    "code": "",
+    "group": "primer",
+    "file": "tds/aero/primer/pr143-epoxy-primer.pdf",
+    "updated": "2026-12-09"
+   }
+  ],
   "wood": []
  }
 }
