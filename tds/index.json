@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:15:40.803Z",
+ "updated": "2026-12-09T09:24:55.833Z",
  "sections": {
   "auto": [
    {
@@ -7,6 +7,20 @@
     "code": "",
     "group": "primer",
     "file": "tds/auto/primer/en-105xr.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN 3060S",
+    "code": "",
+    "group": "clear",
+    "file": "tds/auto/clear/en-3060s.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN 679S",
+    "code": "",
+    "group": "clear",
+    "file": "tds/auto/clear/en-679s.pdf",
     "updated": "2026-12-09"
    },
    {
@@ -21,6 +35,34 @@
     "code": "",
     "group": "primer",
     "file": "tds/auto/primer/en-825r.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN CC6400",
+    "code": "",
+    "group": "clear",
+    "file": "tds/auto/clear/en-cc6400.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN CC6500",
+    "code": "",
+    "group": "clear",
+    "file": "tds/auto/clear/en-cc6500.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN CC6770",
+    "code": "",
+    "group": "clear",
+    "file": "tds/auto/clear/en-cc6770.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "EN CX MattClearSystem",
+    "code": "",
+    "group": "clear",
+    "file": "tds/auto/clear/en-cx-mattclearsystem.pdf",
     "updated": "2026-12-09"
    },
    {
