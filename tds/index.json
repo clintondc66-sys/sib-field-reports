@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:51:51.549Z",
+ "updated": "2026-12-09T12:02:58.378Z",
  "sections": {
   "auto": [
    {
@@ -166,6 +166,56 @@
     "updated": "2026-12-09"
    }
   ],
-  "wood": []
+  "wood": [
+   {
+    "name": "FPP444TIX",
+    "code": "",
+    "group": "primer",
+    "file": "tds/wood/primer/fpp444tix.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "FPU32I",
+    "code": "",
+    "group": "sealer",
+    "file": "tds/wood/sealer/fpu32i.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "FPU43TIX",
+    "code": "",
+    "group": "sealer",
+    "file": "tds/wood/sealer/fpu43tix.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "LPP030",
+    "code": "",
+    "group": "top",
+    "file": "tds/wood/top/lpp030.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "OPU243G10",
+    "code": "",
+    "group": "top",
+    "file": "tds/wood/top/opu243g10.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "OPU243G30",
+    "code": "",
+    "group": "top",
+    "file": "tds/wood/top/opu243g30.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "OPU400S01",
+    "code": "",
+    "group": "top",
+    "file": "tds/wood/top/opu400s01.pdf",
+    "updated": "2026-12-09"
+   }
+  ]
  }
 }
