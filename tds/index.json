@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-09T09:24:55.833Z",
+ "updated": "2026-12-09T09:37:44.486Z",
  "sections": {
   "auto": [
+   {
+    "name": "CENTARI 500",
+    "code": "",
+    "group": "top",
+    "file": "tds/auto/top/centari-500.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "CENTARI 600",
+    "code": "",
+    "group": "top",
+    "file": "tds/auto/top/centari-600.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "CROMAX PRO",
+    "code": "",
+    "group": "top",
+    "file": "tds/auto/top/cromax-pro.pdf",
+    "updated": "2026-12-09"
+   },
    {
     "name": "EN 105XR",
     "code": "",
