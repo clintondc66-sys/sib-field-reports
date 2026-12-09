@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:28:45.116Z",
+ "updated": "2026-12-09T12:32:22.339Z",
  "sections": {
   "auto": [
    {
@@ -182,6 +182,13 @@
     "updated": "2026-12-09"
    },
    {
+    "name": "FPU40TIX",
+    "code": "",
+    "group": "sealer",
+    "file": "tds/wood/sealer/fpu40tix.pdf",
+    "updated": "2026-12-09"
+   },
+   {
     "name": "FPU43TIX",
     "code": "",
     "group": "sealer",
@@ -193,6 +200,13 @@
     "code": "",
     "group": "top",
     "file": "tds/wood/top/lpp030.pdf",
+    "updated": "2026-12-09"
+   },
+   {
+    "name": "LPU132",
+    "code": "",
+    "group": "top",
+    "file": "tds/wood/top/lpu132.pdf",
     "updated": "2026-12-09"
    },
    {
