@@ -1,0 +1,269 @@
+{
+ "updated": "2026-12-10T14:25:13.675Z",
+ "items": [
+  {
+   "no": "01",
+   "name": "Vehicle Wash Process",
+   "video": {
+    "file": "howto/videos/01-vehicle-wash-process.mp4",
+    "size": 4126788
+   },
+   "chart": {
+    "file": "howto/charts/01-vehicle-wash-process.pdf",
+    "size": 735700
+   }
+  },
+  {
+   "no": "02",
+   "name": "Prep Colour Reading",
+   "video": {
+    "file": "howto/videos/02-prep-colour-reading.mp4",
+    "size": 3355538
+   },
+   "chart": {
+    "file": "howto/charts/02-prep-colour-reading.pdf",
+    "size": 669680
+   }
+  },
+  {
+   "no": "02b",
+   "name": "Irus Scan",
+   "video": {
+    "file": "howto/videos/02b-irus-scan.mp4",
+    "size": 4067053
+   },
+   "chart": {
+    "file": "howto/charts/02b-irus-scan.pdf",
+    "size": 766968
+   }
+  },
+  {
+   "no": "03",
+   "name": "Colour Spray Out 2-Stage",
+   "video": {
+    "file": "howto/videos/03-colour-spray-out-2-stage.mp4",
+    "size": 3279210
+   },
+   "chart": {
+    "file": "howto/charts/03-colour-spray-out-2-stage.pdf",
+    "size": 610668
+   }
+  },
+  {
+   "no": "04",
+   "name": "Colour Spray Out 3-Stage",
+   "video": {
+    "file": "howto/videos/04-colour-spray-out-3-stage.mp4",
+    "size": 3952798
+   },
+   "chart": {
+    "file": "howto/charts/04-colour-spray-out-3-stage.pdf",
+    "size": 666861
+   }
+  },
+  {
+   "no": "05",
+   "name": "Colour Spray Out Tinted Clear",
+   "video": {
+    "file": "howto/videos/05-colour-spray-out-tinted-clear.mp4",
+    "size": 4233816
+   },
+   "chart": {
+    "file": "howto/charts/05-colour-spray-out-tinted-clear.pdf",
+    "size": 825497
+   }
+  },
+  {
+   "no": "06",
+   "name": "Preparatory Surface Degreasing",
+   "video": {
+    "file": "howto/videos/06-preparatory-surface-degreasing.mp4",
+    "size": 2370346
+   },
+   "chart": {
+    "file": "howto/charts/06-preparatory-surface-degreasing.pdf",
+    "size": 468355
+   }
+  },
+  {
+   "no": "07",
+   "name": "New Metal Part E-Coat",
+   "video": {
+    "file": "howto/videos/07-new-metal-part-e-coat.mp4",
+    "size": 4252823
+   },
+   "chart": {
+    "file": "howto/charts/07-new-metal-part-e-coat.pdf",
+    "size": 822452
+   }
+  },
+  {
+   "no": "08",
+   "name": "Damaged Metal Part",
+   "video": {
+    "file": "howto/videos/08-damaged-metal-part.mp4",
+    "size": 3937824
+   },
+   "chart": {
+    "file": "howto/charts/08-damaged-metal-part.pdf",
+    "size": 1638539
+   }
+  },
+  {
+   "no": "09",
+   "name": "Major Damaged Metal Part",
+   "video": {
+    "file": "howto/videos/09-major-damaged-metal-part.mp4",
+    "size": 4841274
+   },
+   "chart": {
+    "file": "howto/charts/09-major-damaged-metal-part.pdf",
+    "size": 830596
+   }
+  },
+  {
+   "no": "10",
+   "name": "Strip Panel Procedure",
+   "video": {
+    "file": "howto/videos/10-strip-panel-procedure.mp4",
+    "size": 2184655
+   },
+   "chart": {
+    "file": "howto/charts/10-strip-panel-procedure.pdf",
+    "size": 234654
+   }
+  },
+  {
+   "no": "11",
+   "name": "Damaged Plastic Part",
+   "video": {
+    "file": "howto/videos/11-damaged-plastic-part.mp4",
+    "size": 4527869
+   },
+   "chart": {
+    "file": "howto/charts/11-damaged-plastic-part.pdf",
+    "size": 1836269
+   }
+  },
+  {
+   "no": "12",
+   "name": "New Plastic Part Unprimed",
+   "video": {
+    "file": "howto/videos/12-new-plastic-part-unprimed.mp4",
+    "size": 2740926
+   },
+   "chart": {
+    "file": "howto/charts/12-new-plastic-part-unprimed.pdf",
+    "size": 1467566
+   }
+  },
+  {
+   "no": "13",
+   "name": "Factory Primed Plastic Parts",
+   "video": {
+    "file": "howto/videos/13-factory-primed-plastic-parts.mp4",
+    "size": 3071077
+   },
+   "chart": {
+    "file": "howto/charts/13-factory-primed-plastic-parts.pdf",
+    "size": 1767195
+   }
+  },
+  {
+   "no": "14",
+   "name": "Preparation for BC Blend",
+   "video": {
+    "file": "howto/videos/14-preparation-for-bc-blend.mp4",
+    "size": 2792534
+   },
+   "chart": {
+    "file": "howto/charts/14-preparation-for-bc-blend.pdf",
+    "size": 700765
+   }
+  },
+  {
+   "no": "15",
+   "name": "Preparation for Clearcoat Fade Out",
+   "video": {
+    "file": "howto/videos/15-preparation-for-clearcoat-fade-out.mp4",
+    "size": 3606826
+   },
+   "chart": {
+    "file": "howto/charts/15-preparation-for-clearcoat-fade-out.pdf",
+    "size": 924920
+   }
+  },
+  {
+   "no": "16",
+   "name": "Surface Cleaning Prior Topcoating",
+   "video": {
+    "file": "howto/videos/16-surface-cleaning-prior-topcoating.mp4",
+    "size": 2624281
+   },
+   "chart": {
+    "file": "howto/charts/16-surface-cleaning-prior-topcoating.pdf",
+    "size": 619409
+   }
+  },
+  {
+   "no": "17",
+   "name": "Stationary Glass",
+   "video": {
+    "file": "howto/videos/17-stationary-glass.mp4",
+    "size": 3289434
+   },
+   "chart": {
+    "file": "howto/charts/17-stationary-glass.pdf",
+    "size": 755603
+   }
+  },
+  {
+   "no": "18",
+   "name": "Seam Sealer",
+   "video": {
+    "file": "howto/videos/18-seam-sealer.mp4",
+    "size": 2252002
+   },
+   "chart": {
+    "file": "howto/charts/18-seam-sealer.pdf",
+    "size": 648751
+   }
+  },
+  {
+   "no": "19",
+   "name": "Ceramic Wax Removal Process",
+   "video": {
+    "file": "howto/videos/19-ceramic-wax-removal-process.mp4",
+    "size": 1465911
+   },
+   "chart": {
+    "file": "howto/charts/19-ceramic-wax-removal-process.pdf",
+    "size": 1027268
+   }
+  },
+  {
+   "no": "20",
+   "name": "Carbon Fibre Colour Coated",
+   "video": {
+    "file": "howto/videos/20-carbon-fibre-colour-coated.mp4",
+    "size": 4263161
+   },
+   "chart": {
+    "file": "howto/charts/20-carbon-fibre-colour-coated.pdf",
+    "size": 820074
+   }
+  },
+  {
+   "no": "22",
+   "name": "Spray Gun Set Up",
+   "video": {
+    "file": "howto/videos/22-spray-gun-set-up.mp4",
+    "size": 2878398
+   },
+   "chart": {
+    "file": "howto/charts/22-spray-gun-set-up.pdf",
+    "size": 593402
+   }
+  }
+ ]
+}
