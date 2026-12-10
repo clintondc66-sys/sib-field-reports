@@ -1,7 +1,7 @@
 {
-  "name": "SIB Field Reports",
-  "short_name": "SIB Field",
-  "description": "SIB technical team: Cockpit, vehicle inspections and month-end audits.",
+  "name": "SIB Tech Hub",
+  "short_name": "SIB Tech Hub",
+  "description": "SIB technical team: clock-in, booked visits, Cockpit, reports, audits, data sheets and how-to videos.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,17 +9,7 @@
   "background_color": "#0B0F13",
   "theme_color": "#3A3D40",
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }
