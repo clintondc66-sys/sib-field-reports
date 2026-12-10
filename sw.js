@@ -1,6 +1,6 @@
 /* SIB Field Reports offline cache. Bump VERSION on every app update so phones pick it up.
    'sib-howto' (saved How-to videos/charts) and 'sib-pdfjs' (PDF viewer) are kept across updates. */
-const VERSION = 'sib-field-v2.31.0';
+const VERSION = 'sib-field-v2.31.1';
 const JSPDF = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
