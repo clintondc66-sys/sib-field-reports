@@ -1,0 +1,9 @@
+{
+  "note": "People left out of the Technician availability list in SIB Tech Hub (Schedule). Names must match the team list. They can still be booked.",
+  "hide": [
+    "Coenie Brandt",
+    "Karenza Herbst",
+    "Leeroy Sardinha",
+    "Shaun Pavkovich"
+  ]
+}
