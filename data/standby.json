@@ -1,0 +1,275 @@
+{
+ "note": "Saturday standby rotation for SIB Tech Hub (Standby Calendar). person must match the name on the team list; show is the name shown in the calendar. Edit this file to swap Saturdays: no app update needed.",
+ "year": 2027,
+ "contact": {
+  "name": "Clinton",
+  "email": "clinton.ducellier@sib.co.za"
+ },
+ "holidays": [
+  {
+   "date": "2027-05-01",
+   "name": "Workers' Day"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  }
+ ],
+ "saturdays": [
+  {
+   "date": "2027-01-02",
+   "person": "Ellias",
+   "show": "Ellias",
+   "note": "Long weekend"
+  },
+  {
+   "date": "2027-01-09",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-01-16",
+   "person": "Riaan Lee",
+   "show": "Riaan"
+  },
+  {
+   "date": "2027-01-23",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-01-30",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-02-06",
+   "person": "Ellias",
+   "show": "Ellias"
+  },
+  {
+   "date": "2027-02-13",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-02-20",
+   "person": "Riaan Lee",
+   "show": "Riaan"
+  },
+  {
+   "date": "2027-02-27",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-03-06",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-03-13",
+   "person": "Ellias",
+   "show": "Ellias"
+  },
+  {
+   "date": "2027-03-20",
+   "person": "Petrus Craukamp",
+   "show": "Petrus",
+   "note": "Long weekend"
+  },
+  {
+   "date": "2027-03-27",
+   "person": "Riaan Lee",
+   "show": "Riaan",
+   "note": "Easter weekend"
+  },
+  {
+   "date": "2027-04-03",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-04-10",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-04-17",
+   "person": "Ellias",
+   "show": "Ellias"
+  },
+  {
+   "date": "2027-04-24",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-05-08",
+   "person": "Riaan Lee",
+   "show": "Riaan"
+  },
+  {
+   "date": "2027-05-15",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-05-22",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-05-29",
+   "person": "Ellias",
+   "show": "Ellias"
+  },
+  {
+   "date": "2027-06-05",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-06-12",
+   "person": "Riaan Lee",
+   "show": "Riaan"
+  },
+  {
+   "date": "2027-06-19",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-06-26",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-07-03",
+   "person": "Ellias",
+   "show": "Ellias"
+  },
+  {
+   "date": "2027-07-10",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-07-17",
+   "person": "Riaan Lee",
+   "show": "Riaan"
+  },
+  {
+   "date": "2027-07-24",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-07-31",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-08-07",
+   "person": "Ellias",
+   "show": "Ellias",
+   "note": "Long weekend"
+  },
+  {
+   "date": "2027-08-14",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-08-21",
+   "person": "Riaan Lee",
+   "show": "Riaan"
+  },
+  {
+   "date": "2027-08-28",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-09-04",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-09-11",
+   "person": "Ellias",
+   "show": "Ellias"
+  },
+  {
+   "date": "2027-09-18",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-09-25",
+   "person": "Riaan Lee",
+   "show": "Riaan",
+   "note": "Long weekend"
+  },
+  {
+   "date": "2027-10-02",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-10-09",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-10-16",
+   "person": "Ellias",
+   "show": "Ellias"
+  },
+  {
+   "date": "2027-10-23",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-10-30",
+   "person": "Riaan Lee",
+   "show": "Riaan"
+  },
+  {
+   "date": "2027-11-06",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-11-13",
+   "person": "Juan Pierre",
+   "show": "JP"
+  },
+  {
+   "date": "2027-11-20",
+   "person": "Ellias",
+   "show": "Ellias"
+  },
+  {
+   "date": "2027-11-27",
+   "person": "Petrus Craukamp",
+   "show": "Petrus"
+  },
+  {
+   "date": "2027-12-04",
+   "person": "Riaan Lee",
+   "show": "Riaan"
+  },
+  {
+   "date": "2027-12-11",
+   "person": "Wilco Marais",
+   "show": "Wilco"
+  },
+  {
+   "date": "2027-12-18",
+   "person": "Juan Pierre",
+   "show": "JP"
+  }
+ ]
+}
