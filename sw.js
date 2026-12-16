@@ -1,6 +1,6 @@
 /* SIB Field Reports offline cache. Bump VERSION on every app update so phones pick it up.
    'sib-howto' (saved How-to videos/charts) and 'sib-pdfjs' (PDF viewer) are kept across updates. */
-const VERSION = 'sib-field-v2.35.0';
+const VERSION = 'sib-field-v2.35.1';
 const JSPDF = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
@@ -39,8 +39,8 @@ self.addEventListener('fetch', (e) => {
     }).catch(() => caches.match(e.request).then((r) => r || caches.match('./index.html')))
   );
 });
-// v2.35.0: push notifications: the phone's own sound and a long vibration, repeated for about 25 seconds. The push
-// service sends it again every few minutes until the person taps Got it.
+// v2.35.0: push notifications: the phone's own sound and a long vibration, repeated for about 55 seconds. The push
+// service sends it again every minute until the person taps Got it.
 const ANDROID = /android/i.test(self.navigator.userAgent);
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
 async function alertPerson(d) {
@@ -49,7 +49,7 @@ async function alertPerson(d) {
     vibrate: [800, 200, 800, 200, 800, 200, 800], actions: d.id && d.id !== 'test' ? [{ action: 'ok', title: 'Got it' }] : [] };
   const show = () => self.registration.showNotification(d.title || 'SIB Tech Hub', o);
   await show();
-  for (let i = 0; ANDROID && i < 5; i++) { await pause(5000); if (!(await self.registration.getNotifications({ tag })).length) return; await show(); }
+  for (let i = 0; ANDROID && i < 10; i++) { await pause(5000); if (!(await self.registration.getNotifications({ tag })).length) return; await show(); }
 }
 self.addEventListener('push', (e) => {
   let d = {}; try { d = e.data.json(); } catch (err) { /* shown with the standard text */ }
